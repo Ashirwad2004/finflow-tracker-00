@@ -20,22 +20,22 @@ export const HeroPOSMockup: React.FC<HeroPOSMockupProps> = ({
   return (
     <div className="rounded-2xl border-2 border-border/80 bg-card shadow-2xl overflow-hidden text-left transition-all animate-in fade-in duration-200">
       {/* Windows Window Header */}
-      <div className="bg-slate-900 text-slate-200 px-4 py-2.5 flex items-center justify-between text-xs border-b border-slate-800">
-        <div className="flex items-center gap-3">
-          <div className="flex gap-1.5">
+      <div className="bg-slate-900 text-slate-200 px-3 sm:px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs border-b border-slate-800">
+        <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+          <div className="flex gap-1.5 shrink-0">
             <span className="w-3 h-3 rounded-full bg-red-500 inline-block" />
             <span className="w-3 h-3 rounded-full bg-amber-500 inline-block" />
             <span className="w-3 h-3 rounded-full bg-emerald-500 inline-block" />
           </div>
-          <span className="font-semibold text-xs tracking-wide text-slate-100 flex items-center gap-1.5">
-            <Building2 className="w-3.5 h-3.5 text-primary" />
-            RupeeBill POS v3.4 — Dadar West Supermarket (GSTIN: 27AABCU9603R1ZM)
+          <span className="font-semibold text-[11px] sm:text-xs tracking-wide text-slate-100 flex items-center gap-1.5 min-w-0 truncate">
+            <Building2 className="w-3.5 h-3.5 text-primary shrink-0" />
+            <span className="truncate">RupeeBill POS v3.4 — Dadar West Supermarket</span>
           </span>
         </div>
 
-        <div className="flex items-center gap-3 font-mono text-[11px] text-slate-400">
+        <div className="flex items-center gap-2 sm:gap-3 font-mono text-[10px] sm:text-[11px] text-slate-400 shrink-0">
           <span className="bg-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded font-bold">
-            OFFLINE ENGINE: READY (OPFS)
+            OFFLINE READY (OPFS)
           </span>
           <span className="hidden sm:inline">User: Cashier #1 (Admin)</span>
         </div>
@@ -107,23 +107,23 @@ export const HeroPOSMockup: React.FC<HeroPOSMockupProps> = ({
           </div>
 
           {/* Barcode Fast Entry Bar */}
-          <div className="flex items-center gap-2 p-2 rounded-lg border-2 border-primary/40 bg-card">
-            <span className="bg-primary/10 text-primary px-2 py-1 rounded text-xs font-mono font-bold flex items-center gap-1">
+          <div className="flex items-center gap-2 p-2 rounded-lg border-2 border-primary/40 bg-card min-w-0">
+            <span className="bg-primary/10 text-primary px-2 py-1 rounded text-xs font-mono font-bold flex items-center gap-1 shrink-0">
               <Barcode className="w-3.5 h-3.5" /> SCAN
             </span>
             <input
               readOnly
               value="8901030382918 — Scanning Active (Gun Plugged In)"
-              className="w-full text-xs font-mono bg-transparent text-foreground focus:outline-none"
+              className="w-full min-w-0 text-xs font-mono bg-transparent text-foreground focus:outline-none"
             />
-            <span className="text-[11px] text-emerald-600 dark:text-emerald-400 font-bold whitespace-nowrap bg-emerald-500/10 px-2 py-0.5 rounded">
+            <span className="hidden sm:inline-block text-[11px] text-emerald-600 dark:text-emerald-400 font-bold whitespace-nowrap bg-emerald-500/10 px-2 py-0.5 rounded shrink-0">
               Auto Item Add Active
             </span>
           </div>
 
           {/* Itemized Table */}
-          <div className="border border-border rounded-xl overflow-hidden">
-            <table className="w-full text-xs text-left">
+          <div className="border border-border rounded-xl overflow-x-auto">
+            <table className="w-full min-w-[460px] text-xs text-left">
               <thead className="bg-muted/70 text-muted-foreground font-bold border-b border-border">
                 <tr>
                   <th className="p-2.5"># Item Description</th>

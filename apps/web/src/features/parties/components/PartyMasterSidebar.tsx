@@ -43,7 +43,7 @@ export const PartyMasterSidebar: React.FC<PartyMasterSidebarProps> = ({
     };
 
     return (
-        <div className={`w-full md:w-80 lg:w-96 flex flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden shrink-0 ${
+        <div className={`w-full md:w-80 lg:w-96 flex flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden shrink-0 h-full min-h-0 ${
             showMobileDetail ? "hidden md:flex" : "flex"
         } ${className || ""}`}>
             {/* Search & Filter Header */}

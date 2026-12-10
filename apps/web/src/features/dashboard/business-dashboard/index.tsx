@@ -26,7 +26,7 @@ export function BusinessDashboard() {
   } = useBusinessDashboardData();
 
   return (
-    <main className="px-4 lg:px-8 py-8 space-y-8 max-w-7xl mx-auto animate-fade-in font-display">
+    <div className="px-4 sm:px-6 lg:px-8 py-5 sm:py-8 space-y-6 sm:space-y-8 max-w-7xl mx-auto animate-fade-in font-display">
       {/* Metrics Section */}
       <BusinessDashboardMetrics
         totalRevenue={totalRevenue}
@@ -39,7 +39,7 @@ export function BusinessDashboard() {
       />
 
       {/* Revenue Analytics Section */}
-      <div className="p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm">
+      <div className="p-4 sm:p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm">
         <RevenueAnalytics sales={sales} purchases={purchases} expenses={expenses} />
       </div>
 
@@ -63,7 +63,7 @@ export function BusinessDashboard() {
         open={isEditProfileOpen}
         onOpenChange={setIsEditProfileOpen}
       />
-    </main>
+    </div>
   );
 }
 

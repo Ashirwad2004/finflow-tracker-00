@@ -91,7 +91,7 @@ const Index = () => {
   }
 
   return (
-    <div className="lp flex min-h-screen flex-col bg-background text-foreground selection:bg-[hsl(var(--lp-red)/0.18)]">
+    <div className="lp flex min-h-dvh flex-col overflow-x-clip bg-background text-foreground selection:bg-[hsl(var(--lp-red)/0.18)]">
       {/* 1. Navbar */}
       <Navbar onBookDemo={() => setDemoOpen(true)} />
 

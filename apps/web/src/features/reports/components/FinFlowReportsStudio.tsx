@@ -191,7 +191,7 @@ export const FinFlowReportsStudio: React.FC<{
       ref={containerRef}
       className={`flex-1 flex flex-col lg:flex-row h-full min-h-0 max-h-full bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm transition-all duration-200 ${
         isFullscreen
-          ? "fixed inset-0 z-50 rounded-none border-none w-screen h-screen p-0 m-0"
+          ? "fixed inset-0 z-50 rounded-none border-none w-dvw h-dvh p-0 m-0"
           : ""
       }`}
     >

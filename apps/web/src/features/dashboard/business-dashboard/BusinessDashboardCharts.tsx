@@ -32,12 +32,12 @@ export function BusinessDashboardCharts({
   return (
     <div className="grid grid-cols-1 gap-6 xl:grid-cols-3">
       {/* Large Line Chart */}
-      <div className="p-6 bg-white border shadow-sm xl:col-span-2 dark:bg-slate-900 rounded-xl border-slate-200 dark:border-slate-800">
-        <div className="flex items-center justify-between mb-6">
+      <div className="p-4 sm:p-6 bg-white border shadow-sm xl:col-span-2 dark:bg-slate-900 rounded-xl border-slate-200 dark:border-slate-800">
+        <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
           <h4 className="text-lg font-bold text-slate-900 dark:text-white">
             Profit & Loss Performance
           </h4>
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-3 sm:gap-4">
             <div className="flex items-center gap-2">
               <span className="rounded-full size-3 bg-primary"></span>
               <span className="text-xs text-slate-500">Revenue</span>

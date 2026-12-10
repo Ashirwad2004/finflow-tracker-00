@@ -189,38 +189,38 @@ export default function OnlineStorePage() {
         <div className="flex-1">
           <Tabs defaultValue="orders" className="w-full space-y-6">
             <TabsList
-              className={`grid h-12 w-full bg-muted/65 p-1 rounded-xl border ${
-                isSalesman ? "grid-cols-2 max-w-xs" : "grid-cols-8 max-w-6xl"
+              className={`flex items-center justify-start overflow-x-auto no-scrollbar h-auto min-h-11 w-full bg-muted/65 p-1 rounded-xl border gap-1 ${
+                isSalesman ? "sm:grid sm:grid-cols-2 max-w-xs" : "lg:grid lg:grid-cols-8 max-w-6xl"
               }`}
             >
-              <TabsTrigger value="orders" className="rounded-lg text-xs font-semibold">
+              <TabsTrigger value="orders" className="shrink-0 rounded-lg text-xs font-semibold px-3 py-2">
                 Orders
               </TabsTrigger>
               {!isSalesman && (
                 <>
-                  <TabsTrigger value="payments" className="rounded-lg text-xs font-semibold">
+                  <TabsTrigger value="payments" className="shrink-0 rounded-lg text-xs font-semibold px-3 py-2">
                     Payments
                   </TabsTrigger>
-                  <TabsTrigger value="refunds" className="rounded-lg text-xs font-semibold">
+                  <TabsTrigger value="refunds" className="shrink-0 rounded-lg text-xs font-semibold px-3 py-2">
                     Refunds
                   </TabsTrigger>
                 </>
               )}
-              <TabsTrigger value="returns" className="rounded-lg text-xs font-semibold">
+              <TabsTrigger value="returns" className="shrink-0 rounded-lg text-xs font-semibold px-3 py-2">
                 Returns
               </TabsTrigger>
               {!isSalesman && (
                 <>
-                  <TabsTrigger value="salesmen" className="rounded-lg text-xs font-semibold">
+                  <TabsTrigger value="salesmen" className="shrink-0 rounded-lg text-xs font-semibold px-3 py-2">
                     Salesmen
                   </TabsTrigger>
-                  <TabsTrigger value="analytics" className="rounded-lg text-xs font-semibold">
+                  <TabsTrigger value="analytics" className="shrink-0 rounded-lg text-xs font-semibold px-3 py-2">
                     Analytics
                   </TabsTrigger>
-                  <TabsTrigger value="audit" className="rounded-lg text-xs font-semibold">
+                  <TabsTrigger value="audit" className="shrink-0 rounded-lg text-xs font-semibold px-3 py-2">
                     Audit
                   </TabsTrigger>
-                  <TabsTrigger value="pay-settings" className="rounded-lg text-xs font-semibold">
+                  <TabsTrigger value="pay-settings" className="shrink-0 rounded-lg text-xs font-semibold px-3 py-2">
                     <CreditCard className="w-3 h-3 mr-1" /> Pay Setup
                   </TabsTrigger>
                 </>

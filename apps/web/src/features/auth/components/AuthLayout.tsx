@@ -17,8 +17,8 @@ const trustItems = [
 
 export const AuthLayout: React.FC<AuthLayoutProps> = ({ children, title, description }) => {
   return (
-    <div className="min-h-screen w-full bg-background">
-      <main className="mx-auto flex min-h-screen w-full max-w-6xl flex-col items-center justify-center px-4 py-8 sm:px-6">
+    <div className="min-h-dvh w-full bg-background">
+      <main className="mx-auto flex min-h-dvh w-full max-w-6xl flex-col items-center justify-center px-4 py-8 sm:px-6">
         <div className="mb-8 flex justify-center">
           <Logo size={40} showText={true} />
         </div>

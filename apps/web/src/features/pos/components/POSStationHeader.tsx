@@ -45,12 +45,12 @@ export const POSStationHeader: React.FC<POSStationHeaderProps> = ({
   onToggleFullscreen,
 }) => {
   return (
-    <header className="h-16 px-4 sm:px-6 border-b border-border/80 bg-card/60 backdrop-blur-md flex items-center justify-between gap-3 shrink-0 sticky top-0 z-10 shadow-2xs">
+    <header className="min-h-14 py-2 px-3 sm:px-6 border-b border-border/80 bg-card/60 backdrop-blur-md flex flex-wrap items-center justify-between gap-2 sm:gap-3 shrink-0 sticky top-0 z-10 shadow-2xs">
       {/* Left station identity & status pills */}
-      <div className="flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+      <div className="flex items-center gap-2 sm:gap-3.5 min-w-0 flex-wrap">
         <div className="flex items-center gap-2.5">
-          <div className="w-9 h-9 rounded-xl bg-primary/10 border border-primary/20 text-primary flex items-center justify-center font-bold shadow-2xs">
-            <Store className="w-5 h-5" />
+          <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-primary/10 border border-primary/20 text-primary flex items-center justify-center font-bold shadow-2xs shrink-0">
+            <Store className="w-4 h-4 sm:w-5 sm:h-5" />
           </div>
           <div className="min-w-0 hidden md:block">
             <h1 className="text-sm font-bold text-foreground truncate leading-tight">
@@ -67,7 +67,7 @@ export const POSStationHeader: React.FC<POSStationHeaderProps> = ({
         {/* Online / Offline status badge */}
         <Badge
           variant="outline"
-          className={`text-[11px] font-medium h-7 px-2.5 flex items-center gap-1.5 transition-colors ${
+          className={`text-[11px] font-medium h-7 px-2 sm:px-2.5 flex items-center gap-1.5 transition-colors shrink-0 ${
             isOnline
               ? "border-emerald-500/30 text-emerald-600 dark:text-emerald-400 bg-emerald-500/10"
               : "border-amber-500/30 text-amber-600 dark:text-amber-400 bg-amber-500/10 animate-pulse"
@@ -80,7 +80,7 @@ export const POSStationHeader: React.FC<POSStationHeaderProps> = ({
         {/* Register Shift Pill */}
         <button
           onClick={onOpenShift}
-          className="flex items-center gap-2 px-3 py-1 rounded-full border border-border/80 bg-background hover:bg-muted/80 text-xs text-foreground transition-all shadow-2xs group cursor-pointer"
+          className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 rounded-full border border-border/80 bg-background hover:bg-muted/80 text-[11px] sm:text-xs text-foreground transition-all shadow-2xs group cursor-pointer shrink-0"
           title="Click to view Cash Register Float / Shift"
         >
           <span

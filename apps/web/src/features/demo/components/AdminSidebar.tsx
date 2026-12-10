@@ -15,7 +15,7 @@ export const AdminSidebar: React.FC<AdminSidebarProps> = ({
   onSignOut,
 }) => {
   return (
-    <aside className="w-64 min-h-screen bg-slate-900 border-r border-slate-800 flex flex-col sticky top-0 h-screen">
+    <aside className="w-full md:w-64 h-full md:min-h-dvh bg-slate-900 md:border-r border-slate-800 flex flex-col md:sticky md:top-0 md:h-dvh">
       <div className="px-6 py-5 border-b border-slate-800/70">
         <div className="flex flex-col gap-2">
           <Logo size={28} showText={true} theme="dark" />

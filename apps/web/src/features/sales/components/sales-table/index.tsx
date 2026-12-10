@@ -64,7 +64,7 @@ export const SalesTable: React.FC<SalesTableProps> = ({
   });
 
   return (
-    <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden flex flex-col flex-1 min-h-0">
+    <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden flex flex-col flex-1 min-h-[360px] lg:min-h-0">
       <SalesTableFilterBar
         filterStatus={filterStatus}
         setFilterStatus={setFilterStatus}

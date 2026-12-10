@@ -43,13 +43,13 @@ export function AppLayout({ children }: AppLayoutProps) {
 
   return (
     <AppLayoutContext.Provider value={true}>
-      <div className="h-screen w-full flex flex-col bg-background overflow-hidden">
+      <div className="h-dvh w-full flex flex-col bg-background overflow-hidden">
         <OfflineBanner />
         <header className="md:hidden flex h-14 shrink-0 items-center justify-between border-b bg-card px-4">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 min-w-0">
             <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="-ml-2" aria-label="Open navigation">
+                <Button variant="ghost" size="icon" className="-ml-2 shrink-0" aria-label="Open navigation">
                   <Menu className="h-5 w-5" />
                 </Button>
               </SheetTrigger>
@@ -59,15 +59,15 @@ export function AppLayout({ children }: AppLayoutProps) {
             </Sheet>
             <Logo size={28} showText={true} />
           </div>
-          <div className="flex items-center gap-1">
+          <div className="flex items-center gap-1 shrink-0">
             <SyncStatusBadge />
           </div>
         </header>
-        <div className="flex-1 flex overflow-hidden">
+        <div className="flex-1 min-h-0 flex overflow-hidden">
           <div className="hidden md:block h-full shrink-0">
             <AppSidebar />
           </div>
-          <main className="flex-1 h-full overflow-y-auto relative">
+          <main className="flex-1 min-w-0 h-full overflow-y-auto overflow-x-hidden relative">
             {children || <Outlet />}
           </main>
         </div>

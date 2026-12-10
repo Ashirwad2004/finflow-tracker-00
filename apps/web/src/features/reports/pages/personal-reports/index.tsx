@@ -47,20 +47,20 @@ export default function PersonalReports() {
         />
 
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-          <TabsList className="grid w-full lg:w-fit grid-cols-2 lg:grid-cols-5 bg-muted/50 p-1 rounded-xl mb-8">
-            <TabsTrigger value="party-wise" className="rounded-lg gap-2 text-sm">
+          <TabsList className="flex items-center justify-start overflow-x-auto no-scrollbar h-auto w-full lg:w-fit lg:grid lg:grid-cols-5 bg-muted/50 p-1 rounded-xl mb-6 gap-1">
+            <TabsTrigger value="party-wise" className="shrink-0 rounded-lg gap-2 text-xs sm:text-sm py-2">
               <Users className="w-4 h-4" /> Party-wise Net
             </TabsTrigger>
-            <TabsTrigger value="lent" className="rounded-lg gap-2 text-sm">
+            <TabsTrigger value="lent" className="shrink-0 rounded-lg gap-2 text-xs sm:text-sm py-2">
               <HandCoins className="w-4 h-4" /> Lent Ledger
             </TabsTrigger>
-            <TabsTrigger value="borrowed" className="rounded-lg gap-2 text-sm">
+            <TabsTrigger value="borrowed" className="shrink-0 rounded-lg gap-2 text-xs sm:text-sm py-2">
               <RefreshCcw className="w-4 h-4" /> Borrowed Ledger
             </TabsTrigger>
-            <TabsTrigger value="expenses" className="rounded-lg gap-2 text-sm">
+            <TabsTrigger value="expenses" className="shrink-0 rounded-lg gap-2 text-xs sm:text-sm py-2">
               <Receipt className="w-4 h-4" /> Expenses Recap
             </TabsTrigger>
-            <TabsTrigger value="group-report" className="rounded-lg gap-2 text-sm">
+            <TabsTrigger value="group-report" className="shrink-0 rounded-lg gap-2 text-xs sm:text-sm py-2">
               <Users className="w-4 h-4" /> Group Report
             </TabsTrigger>
           </TabsList>

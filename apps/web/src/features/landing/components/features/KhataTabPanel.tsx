@@ -89,28 +89,28 @@ export const KhataTabPanel: React.FC = () => {
       {/* Right Column: Realistic Native Software Mockup Window */}
       <div className="lp-product lg:col-span-6 flex flex-col rounded-2xl border border-border bg-muted/30 overflow-hidden">
         {/* Mockup Window Titlebar */}
-        <div className="px-4 py-3 bg-muted/80 border-b border-border flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="flex gap-1.5">
+        <div className="px-4 py-3 bg-muted/80 border-b border-border flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 min-w-0">
+            <div className="flex gap-1.5 shrink-0">
               <div className="w-2.5 h-2.5 rounded-full bg-[#ff5f56]" />
               <div className="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]" />
               <div className="w-2.5 h-2.5 rounded-full bg-[#27c93f]" />
             </div>
-            <span className="text-xs font-bold text-foreground font-mono ml-2">
+            <span className="text-xs font-bold text-foreground font-mono ml-2 truncate">
               RupeeBill Party Ledger • Account #KH-4892
             </span>
           </div>
-          <span className="text-[10px] font-mono bg-rose-500/10 text-rose-600 dark:text-rose-400 px-2 py-0.5 rounded font-bold border border-rose-500/20">
+          <span className="text-[10px] font-mono bg-rose-500/10 text-rose-600 dark:text-rose-400 px-2 py-0.5 rounded font-bold border border-rose-500/20 shrink-0">
             ₹34,800 Total Receivables
           </span>
         </div>
 
         {/* Sub-View Switcher */}
-        <div className="p-3 bg-background/50 border-b border-border/60 flex items-center justify-between text-xs">
-          <div className="flex items-center gap-1.5">
-            <span className="font-bold text-foreground">Party: Priya Verma (Green Leaf)</span>
+        <div className="p-3 bg-background/50 border-b border-border/60 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div className="flex items-center gap-1.5 min-w-0">
+            <span className="font-bold text-foreground truncate">Party: Priya Verma (Green Leaf)</span>
           </div>
-          <div className="flex gap-1 bg-muted p-1 rounded-lg">
+          <div className="flex flex-wrap gap-1 bg-muted p-1 rounded-lg max-w-full">
             <button
               onClick={() => setKhataView("statement")}
               className={`px-3 py-1 rounded text-[11px] font-bold transition-all ${
@@ -157,7 +157,8 @@ export const KhataTabPanel: React.FC = () => {
               </div>
 
               {/* Transaction Ledger Table */}
-              <div className="border border-border/80 rounded-xl overflow-hidden bg-card text-xs">
+              <div className="border border-border/80 rounded-xl overflow-x-auto bg-card text-xs">
+                <div className="min-w-[400px]">
                 <div className="bg-muted/70 p-2 font-bold grid grid-cols-12 text-muted-foreground text-[11px] border-b border-border">
                   <span className="col-span-3">Date</span>
                   <span className="col-span-4">Particulars</span>
@@ -185,6 +186,7 @@ export const KhataTabPanel: React.FC = () => {
                     <span className="col-span-2 text-right font-mono text-emerald-600">-₹4,250</span>
                     <span className="col-span-3 text-right font-mono font-bold text-rose-600">₹14,250 Dr</span>
                   </div>
+                </div>
                 </div>
               </div>
 

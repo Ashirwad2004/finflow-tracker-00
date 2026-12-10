@@ -88,26 +88,26 @@ export const ReportsTabPanel: React.FC = () => {
       {/* Right Column: Realistic Native Software Mockup Window */}
       <div className="lp-product lg:col-span-6 flex flex-col rounded-2xl border border-border bg-muted/30 overflow-hidden">
         {/* Mockup Window Titlebar */}
-        <div className="px-4 py-3 bg-muted/80 border-b border-border flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="flex gap-1.5">
+        <div className="px-4 py-3 bg-muted/80 border-b border-border flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 min-w-0">
+            <div className="flex gap-1.5 shrink-0">
               <div className="w-2.5 h-2.5 rounded-full bg-[#ff5f56]" />
               <div className="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]" />
               <div className="w-2.5 h-2.5 rounded-full bg-[#27c93f]" />
             </div>
-            <span className="text-xs font-bold text-foreground font-mono ml-2">
+            <span className="text-xs font-bold text-foreground font-mono ml-2 truncate">
               RupeeBill GST Compliance Suite • Filing Month: Sep 2026
             </span>
           </div>
-          <span className="text-[10px] font-mono bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 px-2 py-0.5 rounded font-bold border border-emerald-500/20">
+          <span className="text-[10px] font-mono bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 px-2 py-0.5 rounded font-bold border border-emerald-500/20 shrink-0">
             GST Portal Validated
           </span>
         </div>
 
         {/* Sub-Format Switcher */}
-        <div className="p-3 bg-background/50 border-b border-border/60 flex items-center justify-between text-xs">
+        <div className="p-3 bg-background/50 border-b border-border/60 flex flex-wrap items-center justify-between gap-2 text-xs">
           <span className="text-muted-foreground font-medium">Report Schedule:</span>
-          <div className="flex gap-1 bg-muted p-1 rounded-lg">
+          <div className="flex flex-wrap gap-1 bg-muted p-1 rounded-lg max-w-full">
             <button
               onClick={() => setTaxReportType("gstr1")}
               className={`px-3 py-1 rounded text-[11px] font-bold transition-all ${
@@ -135,8 +135,8 @@ export const ReportsTabPanel: React.FC = () => {
         <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3 bg-zinc-100/50 dark:bg-zinc-950/50">
           {taxReportType === "gstr1" ? (
             <div className="space-y-3">
-              <div className="border border-border rounded-xl overflow-hidden bg-card text-xs shadow-sm">
-                <table className="w-full text-left">
+              <div className="border border-border rounded-xl overflow-x-auto bg-card text-xs shadow-sm">
+                <table className="w-full min-w-[380px] text-left">
                   <thead className="bg-muted/70 text-muted-foreground font-bold border-b border-border text-[11px]">
                     <tr>
                       <th className="p-2.5">GST Slab</th>

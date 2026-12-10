@@ -205,7 +205,7 @@ const PartiesPage = () => {
 
           {/* RIGHT PANEL: Master-Detail Active Party View & Statement */}
           <div
-            className={`flex-1 flex flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden min-w-0 ${
+            className={`flex-1 flex flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden min-w-0 min-h-0 h-full ${
               showMobileDetail ? "flex" : "hidden md:flex"
             }`}
           >

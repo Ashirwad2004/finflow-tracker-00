@@ -96,8 +96,8 @@ export const Dashboard = () => {
 
     return (
         <AppLayout>
-            <div className="min-h-screen bg-background bg-noise">
-                <main className="container mx-auto px-4 py-8">
+            <div className="min-h-full bg-background bg-noise">
+                <div className="container mx-auto px-4 py-5 sm:py-8">
                     {/* Header */}
                     <DashboardSummaryHeader
                         displayName={profile?.display_name || "User"}
@@ -225,7 +225,7 @@ export const Dashboard = () => {
                             </motion.div>
                         </div>
                     </div>
-                </main>
+                </div>
 
                 {/* Modals & Dialogs Manager */}
                 <DashboardDialogs
