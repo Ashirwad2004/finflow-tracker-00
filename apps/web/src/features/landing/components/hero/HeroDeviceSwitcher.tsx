@@ -65,7 +65,7 @@ export const HeroDeviceSwitcher: React.FC<HeroDeviceSwitcherProps> = ({
       <div
         role="tablist"
         aria-label="Choose a product view"
-        className="flex items-center gap-1 self-start border border-[hsl(var(--lp-rule-strong))] bg-[hsl(var(--lp-ink)/0.04)] p-1 sm:self-auto"
+        className="flex max-w-full items-center gap-1 self-start overflow-x-auto no-scrollbar border border-[hsl(var(--lp-rule-strong))] bg-[hsl(var(--lp-ink)/0.04)] p-1 sm:self-auto"
       >
         {DEVICE_TABS.map((tab) => {
           const active = deviceTab === tab.id;

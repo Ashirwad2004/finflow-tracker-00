@@ -49,7 +49,7 @@ export const ReportsHeaderControls: React.FC<ReportsHeaderControlsProps> = ({
   onToggleFullscreen,
 }) => {
   return (
-    <div className="shrink-0 p-3.5 border-b border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/50 flex flex-col xl:flex-row xl:items-center justify-between gap-3 z-10">
+    <div className="shrink-0 p-2.5 sm:p-3.5 border-b border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/50 flex flex-col xl:flex-row xl:items-center justify-between gap-2.5 sm:gap-3 z-10">
       {/* Title & Category Info */}
       <div>
         <div className="flex items-center gap-2">

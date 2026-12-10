@@ -181,20 +181,20 @@ const BankDetailsPage: React.FC = () => {
 
         {/* Main Content Workspace Tabs */}
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full space-y-4">
-          <TabsList className="bg-muted p-1 rounded-xl w-full max-w-2xl grid grid-cols-5">
-            <TabsTrigger value="accounts" className="rounded-lg text-xs py-1.5 font-semibold">
+          <TabsList className="bg-muted p-1 rounded-xl w-full max-w-2xl flex items-center justify-start overflow-x-auto no-scrollbar h-auto gap-1 sm:grid sm:grid-cols-5">
+            <TabsTrigger value="accounts" className="shrink-0 rounded-lg text-xs py-1.5 font-semibold">
               Bank Accounts
             </TabsTrigger>
-            <TabsTrigger value="ledger" className="rounded-lg text-xs py-1.5 font-semibold">
+            <TabsTrigger value="ledger" className="shrink-0 rounded-lg text-xs py-1.5 font-semibold">
               Passbook Ledger
             </TabsTrigger>
-            <TabsTrigger value="reconcile" className="rounded-lg text-xs py-1.5 font-semibold">
+            <TabsTrigger value="reconcile" className="shrink-0 rounded-lg text-xs py-1.5 font-semibold">
               Reconcile (BRS)
             </TabsTrigger>
-            <TabsTrigger value="cheques" className="rounded-lg text-xs py-1.5 font-semibold">
+            <TabsTrigger value="cheques" className="shrink-0 rounded-lg text-xs py-1.5 font-semibold">
               Cheques & PDCs
             </TabsTrigger>
-            <TabsTrigger value="analytics" className="rounded-lg text-xs py-1.5 font-semibold">
+            <TabsTrigger value="analytics" className="shrink-0 rounded-lg text-xs py-1.5 font-semibold">
               Analytics
             </TabsTrigger>
           </TabsList>

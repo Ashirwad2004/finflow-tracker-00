@@ -250,12 +250,12 @@ export default function LoyaltyCampaignsPage() {
             </p>
           </div>
 
-          <div className="flex items-center p-1 bg-white border rounded-lg dark:bg-slate-900 border-slate-200 dark:border-slate-800 shadow-sm">
+          <div className="flex items-center p-1 bg-white border rounded-lg dark:bg-slate-900 border-slate-200 dark:border-slate-800 shadow-sm max-w-full overflow-x-auto no-scrollbar">
             {(["overview", "ledger", "campaigns", "settings"] as const).map((tab) => (
               <button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`px-3 py-1.5 text-[11px] font-semibold rounded-md transition-all capitalize ${
+                className={`shrink-0 whitespace-nowrap px-3 py-1.5 text-[11px] font-semibold rounded-md transition-all capitalize ${
                   activeTab === tab
                     ? "bg-primary text-white shadow"
                     : "text-slate-600 dark:text-slate-400 hover:text-slate-950 dark:hover:text-slate-200"

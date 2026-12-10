@@ -18,10 +18,10 @@ export const SalesPageTabNav: React.FC<SalesPageTabNavProps> = ({
   ).length;
 
   return (
-    <div className="flex items-center gap-1.5 p-1 bg-slate-100 dark:bg-slate-800/80 rounded-xl w-fit mb-4">
+    <div className="flex items-center gap-1.5 p-1 bg-slate-100 dark:bg-slate-800/80 rounded-xl w-fit max-w-full overflow-x-auto no-scrollbar mb-4 shrink-0">
       <button
         onClick={() => setActiveTab("invoices")}
-        className={`flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-lg transition-all ${
+        className={`shrink-0 whitespace-nowrap flex items-center gap-2 px-3 sm:px-4 py-2 text-xs font-bold rounded-lg transition-all ${
           activeTab === "invoices"
             ? "bg-white dark:bg-slate-900 text-primary shadow-xs"
             : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
@@ -35,7 +35,7 @@ export const SalesPageTabNav: React.FC<SalesPageTabNavProps> = ({
       </button>
       <button
         onClick={() => setActiveTab("payment-in")}
-        className={`flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-lg transition-all ${
+        className={`shrink-0 whitespace-nowrap flex items-center gap-2 px-3 sm:px-4 py-2 text-xs font-bold rounded-lg transition-all ${
           activeTab === "payment-in"
             ? "bg-emerald-600 text-white shadow-xs"
             : "text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400"
@@ -46,7 +46,7 @@ export const SalesPageTabNav: React.FC<SalesPageTabNavProps> = ({
       </button>
       <button
         onClick={() => setActiveTab("sales-order")}
-        className={`flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-lg transition-all ${
+        className={`shrink-0 whitespace-nowrap flex items-center gap-2 px-3 sm:px-4 py-2 text-xs font-bold rounded-lg transition-all ${
           activeTab === "sales-order"
             ? "bg-indigo-600 text-white shadow-xs"
             : "text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400"

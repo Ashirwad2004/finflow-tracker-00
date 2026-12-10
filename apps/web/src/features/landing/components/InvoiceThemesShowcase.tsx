@@ -306,7 +306,7 @@ export const InvoiceThemesShowcase: React.FC = () => {
                   </div>
                   
                   {/* Action Controls */}
-                  <div className="flex items-center gap-2">
+                  <div className="flex flex-wrap items-center justify-center sm:justify-end gap-2">
                     <Button
                       size="sm"
                       variant="outline"
@@ -363,8 +363,8 @@ export const InvoiceThemesShowcase: React.FC = () => {
               </div>
 
               {/* Physical A4 Sheet Container */}
-              <div className="w-full flex justify-center py-2 px-1 overflow-x-auto">
-                <div className="w-full max-w-[680px] min-w-[340px] transition-all">
+              <div className="w-full py-2 px-1 overflow-x-auto">
+                <div className="mx-auto w-full max-w-[680px] min-w-[300px] transition-all">
                   <AnimatePresence mode="wait">
                     {selectedA4Theme === "modern-blue" && (
                       <motion.div

@@ -234,66 +234,66 @@ export const CustomBuild: React.FC = () => {
                 {/* Main Window Frame */}
                 <div className="relative rounded-2xl border border-white/15 bg-slate-900/95 shadow-2xl shadow-black/80 backdrop-blur-xl overflow-hidden">
                   {/* Browser / App Header */}
-                  <div className="flex items-center justify-between border-b border-white/10 bg-slate-950/70 px-4 py-3">
-                    <div className="flex items-center gap-2">
-                      <div className="flex gap-1.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 bg-slate-950/70 px-3 sm:px-4 py-3">
+                    <div className="flex items-center gap-2 min-w-0">
+                      <div className="flex gap-1.5 shrink-0">
                         <span className="h-2.5 w-2.5 rounded-full bg-rose-500/80" />
                         <span className="h-2.5 w-2.5 rounded-full bg-amber-500/80" />
                         <span className="h-2.5 w-2.5 rounded-full bg-emerald-500/80" />
                       </div>
-                      <div className="ml-2 flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[10px] font-mono text-zinc-300">
-                        <Lock className="h-2.5 w-2.5 text-emerald-400" />
-                        <span>portal.apex-distributors.in</span>
+                      <div className="ml-1 sm:ml-2 flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[10px] font-mono text-zinc-300 min-w-0">
+                        <Lock className="h-2.5 w-2.5 text-emerald-400 shrink-0" />
+                        <span className="truncate">portal.apex-distributors.in</span>
                       </div>
                     </div>
-                    <div className="flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-semibold text-emerald-400">
+                    <div className="flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-semibold text-emerald-400 shrink-0">
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                       <span>Live Sync</span>
                     </div>
                   </div>
 
                   {/* App Content Body */}
-                  <div className="p-4 sm:p-5 space-y-4">
+                  <div className="p-3.5 sm:p-5 space-y-4">
                     {/* Live Metric Badges */}
-                    <div className="grid grid-cols-3 gap-2.5">
-                      <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                      <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5 min-w-0">
                         <div className="text-[10px] font-medium text-zinc-400">Today&apos;s GMV</div>
-                        <div className="mt-0.5 text-sm sm:text-base font-extrabold text-white">₹4,82,500</div>
+                        <div className="mt-0.5 text-sm sm:text-base font-extrabold text-white truncate">₹4,82,500</div>
                         <div className="mt-1 flex items-center gap-1 text-[9px] font-bold text-emerald-400">
-                          <TrendingUp className="h-2.5 w-2.5" /> +18.4%
+                          <TrendingUp className="h-2.5 w-2.5 shrink-0" /> +18.4%
                         </div>
                       </div>
-                      <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5">
+                      <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5 min-w-0">
                         <div className="text-[10px] font-medium text-zinc-400">Wholesale Orders</div>
-                        <div className="mt-0.5 text-sm sm:text-base font-extrabold text-white">48 Active</div>
-                        <div className="mt-1 text-[9px] font-medium text-violet-300">3 Hubs Syncing</div>
+                        <div className="mt-0.5 text-sm sm:text-base font-extrabold text-white truncate">48 Active</div>
+                        <div className="mt-1 text-[9px] font-medium text-violet-300 truncate">3 Hubs Syncing</div>
                       </div>
-                      <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5">
+                      <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5 min-w-0">
                         <div className="text-[10px] font-medium text-zinc-400">Tally ERP Bridge</div>
-                        <div className="mt-0.5 text-sm sm:text-base font-extrabold text-white">Auto-Post</div>
-                        <div className="mt-1 text-[9px] font-bold text-emerald-400">0.4s Latency</div>
+                        <div className="mt-0.5 text-sm sm:text-base font-extrabold text-white truncate">Auto-Post</div>
+                        <div className="mt-1 text-[9px] font-bold text-emerald-400 truncate">0.4s Latency</div>
                       </div>
                     </div>
 
                     {/* Live Automated Activity Feed */}
                     <div className="space-y-2">
-                      <div className="flex items-center justify-between text-[11px] font-bold text-zinc-400 px-1">
+                      <div className="flex items-center justify-between gap-2 text-[11px] font-bold text-zinc-400 px-1">
                         <span>Automated Pipeline Events</span>
-                        <span className="text-[10px] text-zinc-500">Real-Time Webhooks</span>
+                        <span className="text-[10px] text-zinc-500 shrink-0">Real-Time Webhooks</span>
                       </div>
 
                       {/* Event Row 1 */}
-                      <div className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.04] p-2.5 transition-colors hover:bg-white/[0.06]">
-                        <div className="flex items-center gap-2.5">
+                      <div className="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/[0.04] p-2.5 transition-colors hover:bg-white/[0.06]">
+                        <div className="flex items-center gap-2.5 min-w-0">
                           <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#25D366]/15 text-[#25D366]">
                             <MessageCircle className="h-4 w-4" />
                           </div>
-                          <div className="text-left">
-                            <div className="text-xs font-bold text-white">WhatsApp Order #WA-9042</div>
-                            <div className="text-[10px] text-zinc-400">Shree Ganesh Fabrics • 40 Bundles</div>
+                          <div className="text-left min-w-0">
+                            <div className="text-xs font-bold text-white truncate">WhatsApp Order #WA-9042</div>
+                            <div className="text-[10px] text-zinc-400 truncate">Shree Ganesh Fabrics • 40 Bundles</div>
                           </div>
                         </div>
-                        <div className="text-right">
+                        <div className="text-right shrink-0">
                           <div className="text-xs font-bold text-white">₹1,45,000</div>
                           <span className="inline-block mt-0.5 rounded-full border border-emerald-500/30 bg-emerald-500/15 px-2 py-0.5 text-[9px] font-bold text-emerald-400">
                             Invoice Generated
@@ -302,17 +302,17 @@ export const CustomBuild: React.FC = () => {
                       </div>
 
                       {/* Event Row 2 */}
-                      <div className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.04] p-2.5 transition-colors hover:bg-white/[0.06]">
-                        <div className="flex items-center gap-2.5">
+                      <div className="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/[0.04] p-2.5 transition-colors hover:bg-white/[0.06]">
+                        <div className="flex items-center gap-2.5 min-w-0">
                           <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-violet-500/15 text-violet-400">
                             <Database className="h-4 w-4" />
                           </div>
-                          <div className="text-left">
-                            <div className="text-xs font-bold text-white">Tally Prime Direct Bridge</div>
-                            <div className="text-[10px] text-zinc-400">Daybook Voucher #VB-108 Synced</div>
+                          <div className="text-left min-w-0">
+                            <div className="text-xs font-bold text-white truncate">Tally Prime Direct Bridge</div>
+                            <div className="text-[10px] text-zinc-400 truncate">Daybook Voucher #VB-108 Synced</div>
                           </div>
                         </div>
-                        <div className="text-right">
+                        <div className="text-right shrink-0">
                           <div className="text-xs font-bold text-white">₹88,250</div>
                           <span className="inline-block mt-0.5 rounded-full border border-violet-500/30 bg-violet-500/15 px-2 py-0.5 text-[9px] font-bold text-violet-300">
                             Ledger Reconciled
@@ -321,17 +321,17 @@ export const CustomBuild: React.FC = () => {
                       </div>
 
                       {/* Event Row 3 */}
-                      <div className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.04] p-2.5 transition-colors hover:bg-white/[0.06]">
-                        <div className="flex items-center gap-2.5">
+                      <div className="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/[0.04] p-2.5 transition-colors hover:bg-white/[0.06]">
+                        <div className="flex items-center gap-2.5 min-w-0">
                           <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-amber-500/15 text-amber-400">
                             <Truck className="h-4 w-4" />
                           </div>
-                          <div className="text-left">
-                            <div className="text-xs font-bold text-white">E-Way Bill &amp; Dispatch</div>
-                            <div className="text-[10px] text-zinc-400">Godown Central • Truck #MH-12-8921</div>
+                          <div className="text-left min-w-0">
+                            <div className="text-xs font-bold text-white truncate">E-Way Bill &amp; Dispatch</div>
+                            <div className="text-[10px] text-zinc-400 truncate">Godown Central • Truck #MH-12-8921</div>
                           </div>
                         </div>
-                        <div className="text-right">
+                        <div className="text-right shrink-0">
                           <div className="text-xs font-bold text-white">₹2,90,000</div>
                           <span className="inline-block mt-0.5 rounded-full border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[9px] font-bold text-amber-300">
                             Dispatched

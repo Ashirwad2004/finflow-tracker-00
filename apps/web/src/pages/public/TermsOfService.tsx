@@ -36,7 +36,7 @@ export default function TermsOfService() {
   ];
 
   return (
-    <div className="min-h-screen bg-background font-sans selection:bg-primary/20 text-foreground overflow-x-hidden relative">
+    <div className="min-h-dvh bg-background font-sans selection:bg-primary/20 text-foreground overflow-x-clip relative">
       {/* Background Glows */}
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/5 via-background to-background" />
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-primary/10 rounded-[100%] blur-[120px] opacity-40 pointer-events-none" />

@@ -64,7 +64,7 @@ export default function SalesPage() {
 
   return (
     <AppLayout>
-      <div className="flex-1 w-full max-w-7xl mx-auto px-4 lg:px-8 py-4 animate-fade-in text-slate-900 dark:text-slate-100 font-display flex flex-col h-full">
+      <div className="flex-1 w-full max-w-7xl mx-auto px-4 lg:px-8 py-4 animate-fade-in text-slate-900 dark:text-slate-100 font-display flex flex-col min-h-full lg:h-full">
         {/* Header */}
         <SalesPageHeader
           searchTerm={searchTerm}

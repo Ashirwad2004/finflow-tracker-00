@@ -45,7 +45,7 @@ export class ErrorBoundary extends Component<Props, State> {
     public render() {
         if (this.state.hasError) {
             return (
-                <div className="flex flex-col items-center justify-center min-h-screen bg-background p-4 text-center">
+                <div className="flex flex-col items-center justify-center min-h-dvh bg-background p-4 text-center">
                     <div className="bg-destructive/10 p-4 rounded-full mb-4">
                         <AlertCircle className="w-12 h-12 text-destructive" />
                     </div>
@@ -58,7 +58,7 @@ export class ErrorBoundary extends Component<Props, State> {
                     </Button>
                     <div className="mt-8 p-4 bg-muted rounded-lg text-left w-full max-w-2xl overflow-auto text-xs font-mono">
                         <p className="font-bold mb-2">Error Details:</p>
-                        <pre>{this.state.error?.stack}</pre>
+                        <pre className="whitespace-pre-wrap break-words">{this.state.error?.stack}</pre>
                     </div>
                 </div>
             );

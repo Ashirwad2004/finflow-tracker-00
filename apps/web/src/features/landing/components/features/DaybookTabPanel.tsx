@@ -86,24 +86,24 @@ export const DaybookTabPanel: React.FC = () => {
       {/* Right Column: Realistic Native Software Mockup Window */}
       <div className="lp-product lg:col-span-6 flex flex-col rounded-2xl border border-border bg-muted/30 overflow-hidden">
         {/* Mockup Window Titlebar */}
-        <div className="px-4 py-3 bg-muted/80 border-b border-border flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="flex gap-1.5">
+        <div className="px-4 py-3 bg-muted/80 border-b border-border flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 min-w-0">
+            <div className="flex gap-1.5 shrink-0">
               <div className="w-2.5 h-2.5 rounded-full bg-[#ff5f56]" />
               <div className="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]" />
               <div className="w-2.5 h-2.5 rounded-full bg-[#27c93f]" />
             </div>
-            <span className="text-xs font-bold text-foreground font-mono ml-2">
+            <span className="text-xs font-bold text-foreground font-mono ml-2 truncate">
               RupeeBill Daily Daybook • Terminal Counter #01
             </span>
           </div>
-          <span className="inline-flex items-center gap-1 text-[10px] font-mono bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 px-2 py-0.5 rounded font-bold border border-emerald-500/20">
+          <span className="inline-flex items-center gap-1 text-[10px] font-mono bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 px-2 py-0.5 rounded font-bold border border-emerald-500/20 shrink-0">
             ✓ Drawer Balanced (₹0.00)
           </span>
         </div>
 
         {/* Sub-Header */}
-        <div className="p-3 bg-background/50 border-b border-border/60 flex items-center justify-between text-xs">
+        <div className="p-3 bg-background/50 border-b border-border/60 flex flex-wrap items-center justify-between gap-2 text-xs">
           <span className="text-muted-foreground font-medium">Session: Cashier Rahul Sharma</span>
           <span className="font-mono text-xs font-bold text-foreground">Today: 26-Sep-2026</span>
         </div>
